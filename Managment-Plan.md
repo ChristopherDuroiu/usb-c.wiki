@@ -15,5 +15,13 @@
 ## Helpful Habits
 * Don't Procrastinate!!! Code doesn't always run correctly on the first attempt. 
 * Communicate with your team. We can work together to find a solution.
-* It is encouraged to ask for help during class so we can receive guidance from Mr. Mortensen. 
+* It is encouraged to ask for help during class so we can receive guidance from Mr. Mortensen.
+
+## Expectation Summary
+* Always be working on something. If we are presenting, then you should not struggle to find a topic to talk about. 
+* Try to understand what you are coding. We all will refer to the internet for help but don't just copy and paste code. You will probably need to explain it at some time.
+* If you are not pulling your weight, your grade from the scrum master will be lower.
+* It's ok to struggle. Give your full effort. 
+* Communicate with the group, in person or on slack, if you have an idea or are running into problems
+* Most Importantly, **DON'T WAIT TILL THE LAST DAY**. 
 
