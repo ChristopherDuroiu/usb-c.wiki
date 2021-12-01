@@ -25,3 +25,4 @@
 * Communicate with the group, in person or on slack, if you have an idea or are running into problems
 * Most Importantly, **DON'T WAIT TILL THE LAST DAY**. 
 
+_Code Code Code!!!_
