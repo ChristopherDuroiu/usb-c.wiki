@@ -7,3 +7,7 @@
 * Nginx File:  This is the Reverse Proxy configuration setup directing HTTP(S) requests to Web Application. This setup can support multiple Web Applications.
 * DNS routing:  This involves having a friendly domain name to route to the server hosting the Web Application proxy.   Note, port forwarding is required when server has private IP and is behind a router.
 * Certbot (certbot --ngiinx):  This is certificate setup to enable your Web Application to be secure.
+
+## Helpful Habits
+* Be proactive and work on Deployment a couple days or a week before the due date
+* Make sure to ask scrum team, crossover team, or Mr. Mortensen for help
