@@ -25,4 +25,4 @@ ________________________________________________________________________________
 * Once you have completed all these steps your project should be running on your website successfully 
 
 ## Nginx Config
-
+* [Nginx Running Status](https://docs.google.com/document/d/1Ei4OZEkZRD4rnoqA1NBNU6iOBaYLWJ3utBoWIzWbhXc/edit?usp=sharing)
