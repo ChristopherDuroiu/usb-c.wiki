@@ -24,3 +24,6 @@
 
 ## Nginx Config
 * [Nginx Running Status](https://docs.google.com/document/d/1Ei4OZEkZRD4rnoqA1NBNU6iOBaYLWJ3utBoWIzWbhXc/edit?usp=sharing)
+
+## Service Config
+[Service File Running](https://docs.google.com/document/d/10mBxN_CtaX1oK5RCJlxrC2yG9cn-ehCWv2VKGmIGqQs/edit?usp=sharing)
