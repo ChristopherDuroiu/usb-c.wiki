@@ -6,7 +6,7 @@
 
 **Concatenation, rules on mixed type Concatenation**
 
-**Math class, specifically Random usage:** Math class methods - already defined, returns numbers, static (part of java.lang.Math package)****
+**Math class, specifically Random usage:** Math class methods - already defined, returns numbers, static (part of java.lang.Math package)
 
 **Compound Boolean Expression**
 
