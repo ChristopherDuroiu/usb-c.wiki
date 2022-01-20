@@ -12,7 +12,7 @@ Compound Boolean Expression
 
 Truth Tables
 
-De Morgan's Law
+De Morgan's Law: show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
 
 Comparing Numbers
 
