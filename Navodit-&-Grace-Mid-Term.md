@@ -97,7 +97,7 @@ for (int row = 0; row < board.length; row++) {
 
 * Creating a Class, describe Naming Conventions
     * Identifiers can’t use reserved words. Identifiers can’t be words such as null, true and false as they are literals.
- 
+
 * Class name starts with Capital letter.
     * Methods should start with lower case letters and have capital letters every new word
 
@@ -111,11 +111,53 @@ for (int row = 0; row < board.length; row++) {
 * Mutator methods, relationship to setter, describe void return type.
      * Allow the change of instance variables outside of the class. Void return type is used because nothing has to be returned. 
 
+
+```
+public class Dog
+{
+    // Instance Variables
+    String name;
+    String breed;
+    int age;
+    String color;
+ 
+   
+    public Dog(String name, String breed,
+                   int age, String color)
+    {
+        this.name = name;
+        this.breed = breed;
+        this.age = age;
+        this.color = color;
+    }
+ 
+    
+    public String getName()
+    {
+        return name;
+    }
+
+    public void setAge(String newName)
+    {
+       this.name = NewName
+ ```
+
 * Static variables, Class variables
      * Variables that can be anywhere in the class and don’t need to make an object to be able to use them.
 
 * Static methods, Class methods
      * Be able to access methods without creating an object.
+
+```
+static int a = 10;
+
+public static void main(String[] args){
+   int b = 1;
+
+   System.out.println(a + b);
+}
+
+```
 
 * this Keyword
      * reference variable that refers to the current object
