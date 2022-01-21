@@ -22,13 +22,73 @@ public class Main {
   }
 ```
 * Concatenation, rules on mixed type Concatenation
+```
+normal concatenation: 
+String s="Sachin"+" Tendulkar";  
+   System.out.println(s);//Sachin Tendulkar 
+
+mixed type:
+String s=50+30+"Sachin"+40+40;  
+   System.out.println(s);//80Sachin4040
+
+After a string literal, all the + will be treated as string concatenation operator.
+```
 
 * Math class, specifically Random usage: Math class methods - already defined, returns numbers, static (part of java.lang.Math package)
+```
+examples of class usage:
+Math.min(5, 10);
+Math.sqrt(64);
+Math.abs(-4.7);
+Math.random();
 
+full class with random:
+import java.lang.Math;
+  
+class Gfg2 {
+  
+    // driver code
+    public static void main(String args[])
+    {
+        // define the range
+        int max = 10;
+        int min = 1;
+        int range = max - min + 1;
+  
+        // generate random numbers within 1 to 10
+        for (int i = 0; i < 10; i++) {
+            int rand = (int)(Math.random() * range) + min;
+  
+            // Output is different everytime this code is executed
+            System.out.println(rand);
+        }
+    }
+}
+
+```
 * Compound Boolean Expression: == MEAN equal to , != MEAN not equal to , Relational operators evaluate to  || True or False , A two-way selection is written when there are two sets of statements - one to be executed when the boolean condition = true, and another set for when the boolean condition = false. 
+```
+public class TestNum
+{
+   public static void main(String[] args)
+   {
+     int score = 10; // Try -10 and 110
+     if (score < 0 || score > 100)
+     {
+         System.out.println("Score has an illegal value.");
+     }
+     if (score >= 0 && score <= 100)
+     {
+         System.out.println("Score is in the range 0-100");
+     }
 
+   }
+}
+```
 * Truth Tables:  mathematical table used in logic—specifically in connection with Boolean algebra, boolean functions, and propositional calculus
-
+```
+__![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fntci.on.ca%2Fcompsci%2Fjava%2Fch3%2F3_4.html&psig=AOvVaw3gkK1-ImhBCZviEQXA7cGe&ust=1642837101443000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPCbt6WrwvUCFQAAAAAdAAAAABAD)__
+```
 * De Morgan's Law: show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
 
 * Comparing Numbers
