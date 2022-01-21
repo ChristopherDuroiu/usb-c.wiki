@@ -1,0 +1,127 @@
+# Terms
+
+* Casting, specifically for Division
+   * If two integers divide each other, result will be rounded to integer. If double is involved in division, result will be double.
+
+* Casting, specifically for Truncating or Rounding
+   * When a double is converted to an integer, the decimal places are removed.
+
+* Wrapper Classes, why wrap int, double
+   * You can utilize methods on data types by creating a class for them (eg. Integer, Double). Concatenation, rules on mixed type Concatenation
+
+* Math class, specifically Random usage
+    * The java.lang.Math.random() method returns a pseudorandom double type number greater than or equal to 0.0 and less than 1.0.
+
+* Compound Boolean Expression
+    * These are logic operators: || , && , true or false outputs 
+    * Add Images
+
+* Truth Tables
+    * Table which outlines the combination of two boolean values. (T&F, T or F)
+    * Add Image
+
+* Demorgan's law
+    * Set of laws that determine the combination of 2 boolean variables with && / || / ! 
+    * Add Image
+
+* Comparing Numbers
+    * Can compare two integers with ==/>/</!=.equals()
+
+`
+int a = 10;     
+int b =20;
+if(a = b){
+system.out.println("a is the same as b");
+}
+`
+
+* for loop, enhanced for loop
+   * A loop that repeats for a certain amount of time. Enhanced for loop is used to iterate through elements in an array. 
+```
+int[] numbers = {3, 9, 5, -5};
+   
+    for (int number: numbers) {
+      System.out.println(number);
+    }
+```
+* while loop versus do while loop
+   * Iterate through a loop while the condition is true. Do while loop is similar but it is guaranteed to go through once because it checks the 
+             condition after it runs the process.  
+```
+int a = 0;
+while(a<5){
+	System.out.println(a);
+}
+```
+```
+int i=10;
+         do{
+              System.out.println(i);
+              i--;
+         }while(i>1);
+```
+* Nested loops
+    * A loop inside of another loop. Useful for two dimensional arrays
+```
+for (int row = 0; row < board.length; row++) {
+    for (int col = 0; col < board[row].length; col++) {
+       board[row][col] = row * col;
+    }
+ }
+```
+* Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+    * describes the set of all algorithms that run no worse than a certain speed
+
+* Creating a Class, describe Naming Conventions
+    * Identifiers can’t use reserved words. Identifiers can’t be words such as null, true and false as they are literals.
+ 
+* Class name starts with Capital letter.
+    * Methods should start with lower case letters and have capital letters every new word
+
+* Constructor, describe why there is no return
+    * A constructor in Java is a special method that is used to initialize objects. The constructor is called when an object of a class is created. It can be used to set initial values for object attributes. 
+    * It does not have a return because it is not directly called by your code. It's called by the memory allocation and object initialization code in the runtime.
+
+* Accessor methods, relationship to getter
+     * Method that returns the value of a certain instance variable. Need to be used if being called from another class.
+ 
+* Mutator methods, relationship to setter, describe void return type.
+     * Allow the change of instance variables outside of the class. Void return type is used because nothing has to be returned. 
+
+* Static variables, Class variables
+     * Variables that can be anywhere in the class and don’t need to make an object to be able to use them.
+
+* Static methods, Class methods
+     * Be able to access methods without creating an object.
+
+* this Keyword
+     * reference variable that refers to the current object
+
+* main method, tester methods
+     * Method that is used to run and test certain functionalities of a class. After it is tested, the method can be deleted or be set to private. 
+
+* Inheritance, extends
+     * When the parent class’s properties extends over in another class, known as the child class
+     * To extend these properties, the sub class needs to be initialized like so:
+
+* Subclass constructor, super Keyword
+     * A class that is derived from another class. A class from which the subclass is derived is called a superclass
+
+* Overloading a method, same name different parameters Overriding a method, same signature of a method
+     * Overriding is a feature that allows a subclass or child class to implement a method that one of its superclasses or parent classes has already implemented.
+     * Forms of polymorphism
+
+* Abstract Class, Abstract Method
+     * An abstract class is a restricted class that does not have the ability to create objects and instead rely on inheritance.
+     * Abstract Methods can only be used within abstract classes, and they lack bodies, which are provided by the subclass.
+
+* Object superclass methods: toString(), compare(), clone()
+     * These things are the most important and are at the top of the priority list. These super class methods are at the absolute top of the hierarchy and have complete control.
+
+* Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+     * It is late bound when an object is assigned to a variable that is defined to be of type Object. Although this type of object can retain references to any other object, it lacks many of the advantages of early-bound objects.
+
+* Polymorphism: any of overloading, overriding, late binding
+     * Allows us to be able to perform methods in many different ways
+
+
