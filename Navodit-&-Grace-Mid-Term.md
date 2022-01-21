@@ -20,6 +20,13 @@
     * Table which outlines the combination of two boolean values. (T&F, T or F)
     * Add Image
 
+| A | B| A and B| A or B | Not A
+| --- |:---:| ---:| -----:| -----:|
+|False| False| False| False | False |
+|False| True |False |True  | True  |
+|True |False |False |True  |False  |
+|True | True | True | True | False |
+
 * Demorgan's law
     * Set of laws that determine the combination of 2 boolean variables with && / || / ! 
     * Add Image
@@ -34,16 +41,32 @@ if(a = b){
 system.out.println("a is the same as b");
 }
 `
+* Comparing Strings
+   * Can compare two strings with == or !=
+
+```
+String a = Navodit;
+String b = Grace; 
+if(a == b){
+	System.out.println(“They are the same person”)
+}
+```
+
+* Comparing Objects
+   * Take an instance variable of an object and then convert it into hash to compare. 
+
+
 
 * for loop, enhanced for loop
    * A loop that repeats for a certain amount of time. Enhanced for loop is used to iterate through elements in an array. 
-```
-int[] numbers = {3, 9, 5, -5};
+
+```int[] numbers = {3, 9, 5, -5};
    
     for (int number: numbers) {
       System.out.println(number);
     }
 ```
+
 * while loop versus do while loop
    * Iterate through a loop while the condition is true. Do while loop is similar but it is guaranteed to go through once because it checks the 
              condition after it runs the process.  
