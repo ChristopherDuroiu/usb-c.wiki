@@ -1,8 +1,8 @@
-**Casting, specifically for Division**
+*Casting, specifically for Division
 
-**Casting, specifically for Truncating or Rounding**
+*Casting, specifically for Truncating or Rounding
 
-**Wrapper Classes, why wrap int, double:** Integer class must be capitalized and is a wrapper class (not to be confused with the data type, int) , Can create and display objects by wrapping around statements like System.out.println
+*Wrapper Classes, why wrap int, double: Integer class must be capitalized and is a wrapper class (not to be confused with the data type, int) , Can create and display objects by wrapping around statements like System.out.println
 
 **Concatenation, rules on mixed type Concatenation**
 
