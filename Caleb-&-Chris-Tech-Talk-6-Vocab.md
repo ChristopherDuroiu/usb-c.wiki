@@ -88,7 +88,7 @@ public class TestNum
 * Truth Tables:  mathematical table used in logic—specifically in connection with Boolean algebra, boolean functions, and propositional calculus
 ```
 | A | B| A and B| A or B | not A
-| --- |:---:| ---:| -----:| -----:|
+| ---- |:----:| ----:| -----:| ------:|
 |True| False| False| True | False |
 |False| True |False |True  | True  |
 |True |False |False |True  |False  |
