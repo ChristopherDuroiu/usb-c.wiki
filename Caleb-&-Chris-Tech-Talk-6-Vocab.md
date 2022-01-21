@@ -130,46 +130,261 @@ for (String i : cars) {
 }
 ```
 * while loop versus do while loop: These iteration statements change the control of the statements until a condition is met. A boolean expression is evaluated b4 each of the iterations including the 1st. If “true” the loop is created. If “false” the iteration ceases/dies. 
-
+```
+class whileLoopDemo {
+    public static void main(String args[])
+    {
+        // initialization expression
+        int i = 1;
+  
+        // test expression
+        while (i < 6) {
+            System.out.println("Hello World");
+  
+            // update expression
+            i++;
+        }
+    }
+}
+```
 * nested loops: An enhanced for loop has a variable in the header , In each iteration, the variable is assigned to a copy of an element without using the element’s index. Assigning a new value doesn’t change the value stored in the array.
+```
+for (int i = 1; i <= 5; ++i) {
+  // codes
 
+  // inner loop
+  for(int j = 1; j <=2; ++j) {
+    // codes
+  }
+..
+}
+```
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 
 * Creating a Class, describe Naming Conventions
-
+```
+- The prefix of a unique package name is always written in all-lowercase ASCII letters and should be one of the top-level domain names, currently com, edu, gov, mil, net, org, or one of the English two-letter codes identifying countries as specified in ISO Standard 3166, 1981.
+-Class names should be nouns, in mixed case with the first letter of each internal word capitalized. 
+-Interface names should be capitalized like class names.
+-Methods should be verbs, in mixed case with the first letter lowercase, with the first letter of each internal word capitalized.
+-Except for variables, all instance, class, and class constants are in mixed case with a lowercase first letter.
+-The names of variables declared class constants and of ANSI constants should be all uppercase with words separated by underscores 
+```
 * Constructor, describe why there is no return: Constructor needs to initialize the above instance variables, so you must set gradeLevel, name, and age. When a constructor is called, the parameters are local variables, so the variables are only defined inside that constructor. The parameter names are different from the instance variables.
+```
+public class Main {
+  int x;
 
+  public Main(int y) {
+    x = y;
+  }
+
+  public static void main(String[] args) {
+    Main myObj = new Main(5);
+    System.out.println(myObj.x);
+  }
+}
+```
 * Accessor methods, relationship to getter
+```
+public typeOfVar getVarName()
+   {
+      return varName;
+   }
+```
 
 * Mutator methods, relationship to setter, describe void return type
-
+```
+public class CheckingAccount{
+  private int balance;
+  
+  //A mutator method
+  public void setBalance(int newBalance){
+    this.balance = newBalance;
+  }
+}
+```
 * Static variables, Class variables
-
+```
+public static int i;
+    public static int j = 20;
+```
 * Static methods, Class methods
-
+```
+public static void geek(String vocab)
+    {
+        work = vocab;
+    }
+```
 * this Keyword: In a non-static method/constructor, “This” is a reference to the object - which is called by method/constructor. 
 “This” can be used to pass the object as a parameter in a method. 
+```
+public class Main {
+  int x;
 
+  // Constructor with a parameter
+  public Main(int x) {
+    this.x = x;
+  }
+
+  // Call the constructor
+  public static void main(String[] args) {
+    Main myObj = new Main(5);
+    System.out.println("Value of x = " + myObj.x);
+  }
+}
+```
 * main method, tester methods
+```
+public class Test {
 
-* Inheritance, extends: Inheritance can be used to create class hierarchy where the parent classes are called “superclasses” and the child classes are called “subclasses”
-Benefits to inheritance:
-- You don’t need rewrite the methods for every subclass
-- Makes high-level classes more reusable
-- Organizes the code
-- Easier to maintain the program
+static void main(String[] args){
 
-* Subclass constructor, super Keyword: Keyword: Super can be used to call a superclass's constructors and methods. Superclass method can be called in a subclass by using Super with the method name and passing appropriate parameters. 
+	System.out.println("Hello World");
+	
+}
+}
+```
+* Inheritance, extends
+```
+class Bicycle {
+    // the Bicycle class has two fields
+    public int gear;
+    public int speed;
+ 
+    // the Bicycle class has one constructor
+    public Bicycle(int gear, int speed)
+    {
+        this.gear = gear;
+        this.speed = speed;
+    }
+ 
+    // the Bicycle class has three methods
+    public void applyBrake(int decrement)
+    {
+        speed -= decrement;
+    }
+ 
+    public void speedUp(int increment)
+    {
+        speed += increment;
+    }
+ 
+    // toString() method to print info of Bicycle
+    public String toString()
+    {
+        return ("No of gears are " + gear + "\n"
+                + "speed of bicycle is " + speed);
+    }
+}
+ 
+// derived class
+class MountainBike extends Bicycle {
+ 
+    // the MountainBike subclass adds one more field
+    public int seatHeight;
+ 
+    // the MountainBike subclass has one constructor
+    public MountainBike(int gear, int speed,
+                        int startHeight)
+    {
+        // invoking base-class(Bicycle) constructor
+        super(gear, speed);
+        seatHeight = startHeight;
+    }
+ 
+    // the MountainBike subclass adds one more method
+    public void setHeight(int newValue)
+    {
+        seatHeight = newValue;
+    }
+ 
+    // overriding toString() method
+    // of Bicycle to print more info
+    @Override public String toString()
+    {
+        return (super.toString() + "\nseat height is "
+                + seatHeight);
+    }
+}
+```
+* Subclass constructor, super Keyword
 
+public class Subclass extends Superclass {
 
+    // overrides printMethod in Superclass
+    public void printMethod() {
+        super.printMethod();
+        System.out.println("Printed in Subclass");
+    }
+    public static void main(String[] args) {
+        Subclass s = new Subclass();
+        s.printMethod();    
+    }
+}
+```
 * Overloading a method, same name different parameters
+```
+add(int, int)
+add(int, int, int)
+```
+* Overriding a method, same signature of a method
 
-* Overriding a method, same signature of a method: Subclasses of Object often override the equals and toString methods with class-specific implementations. Inherit methods - public methods in the superclass become public methods of the subclass. Override methods  - new and different implementation of an already existing method in the superclass
-
+class Parent {
+    void show()
+    {
+        System.out.println("Parent's show()");
+    }
+}
+  
+// Inherited class
+class Child extends Parent {
+    // This method overrides show() of Parent
+    @Override
+    void show()
+    {
+        System.out.println("Child's show()");
+    }
+}
+```
 * Abstract Class, Abstract Method
-
-* Object superclass methods: toString(), compare(), clone():  Subclasses of Object often override the equals and toString methods with class-specific implementations.
-
+```
+abstract class Animal {
+  // Abstract method (does not have a body)
+  public abstract void animalSound();
+  // Regular method
+  public void sleep() {
+    System.out.println("Zzz");
+  }
+}
+```
+* Object superclass methods: toString(), compare(), clone()
+```
+public String toString()
+    {
+        return name + " " + age + " " + college + " "
+            + course + " " + address;
+    }
+```
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 
-* Polymorphism: any of overloading, overriding, late binding: Utilize the Object class through inheritance. At compile time, methods in or inherited by the declared type determine the correctness of a non-static method call. When you run-time - the actual type is executed for a non-static method call. 
+* Polymorphism: any of overloading, overriding, late binding: Utilize the Object class through inheritance. At compile time, methods in or inherited by the declared type determine the correctness of a non-static method call. When you run-time - the actual type is executed for a non-static method call.
+``` 
+class Animal {
+  public void animalSound() {
+    System.out.println("The animal makes a sound");
+  }
+}
+
+class Pig extends Animal {
+  public void animalSound() {
+    System.out.println("The pig says: wee wee");
+  }
+}
+
+class Dog extends Animal {
+  public void animalSound() {
+    System.out.println("The dog says: bow wow");
+  }
+}
+```
