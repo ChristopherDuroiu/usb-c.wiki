@@ -165,6 +165,22 @@ public static void main(String[] args){
 
 * this Keyword
      * reference variable that refers to the current object
+```
+public class Main { 
+  int x = 0; 
+ 
+ 
+  public Main(int x) {
+  	System.out.println(this.x);
+    this.x = x; 
+  } 
+
+  public static void main(String[] args)  { 
+    Main myObj = new Main(5); 
+    System.out.println(myObj.x);
+  } 
+} 
+```
 
 * main method, tester methods
      * Method that is used to run and test certain functionalities of a class. After it is tested, the method can be deleted or be set to private. 
