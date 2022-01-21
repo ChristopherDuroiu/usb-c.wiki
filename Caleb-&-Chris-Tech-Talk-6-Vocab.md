@@ -1,9 +1,26 @@
 * Casting, specifically for Division
-
+```
+double a = 1.0/2; // java assumes 2 doubles and b = 0.5
+double b = 1/4.0; // java assumed 2 doubles and b = 0.25
+```
 * Casting, specifically for Truncating or Rounding
+```
+int c = 1/2; // java truncates integer division to 0
+int d = 5/4 ; // java truncates integer division to 1
+```
 
 * Wrapper Classes, why wrap int, double: Integer class must be capitalized and is a wrapper class (not to be confused with the data type, int) , Can create and display objects by wrapping around statements like System.out.println
-
+```
+public class Main {
+  public static void main(String[] args) {
+    Integer myInt = 5;
+    Double myDouble = 5.99;
+    Character myChar = 'A';
+    System.out.println(myInt);
+    System.out.println(myDouble);
+    System.out.println(myChar);
+  }
+```
 * Concatenation, rules on mixed type Concatenation
 
 * Math class, specifically Random usage: Math class methods - already defined, returns numbers, static (part of java.lang.Math package)
