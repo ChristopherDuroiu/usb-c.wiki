@@ -4,59 +4,59 @@
 
 * Wrapper Classes, why wrap int, double: Integer class must be capitalized and is a wrapper class (not to be confused with the data type, int) , Can create and display objects by wrapping around statements like System.out.println
 
-**Concatenation, rules on mixed type Concatenation**
+* Concatenation, rules on mixed type Concatenation
 
-**Math class, specifically Random usage:** Math class methods - already defined, returns numbers, static (part of java.lang.Math package)
+* Math class, specifically Random usage: Math class methods - already defined, returns numbers, static (part of java.lang.Math package)
 
-**Compound Boolean Expression:** == MEAN equal to , != MEAN not equal to , Relational operators evaluate to  || True or False , A two-way selection is written when there are two sets of statements - one to be executed when the boolean condition = true, and another set for when the boolean condition = false. 
+* Compound Boolean Expression: == MEAN equal to , != MEAN not equal to , Relational operators evaluate to  || True or False , A two-way selection is written when there are two sets of statements - one to be executed when the boolean condition = true, and another set for when the boolean condition = false. 
 
-**Truth Tables:**  mathematical table used in logic—specifically in connection with Boolean algebra, boolean functions, and propositional calculus
+* Truth Tables:  mathematical table used in logic—specifically in connection with Boolean algebra, boolean functions, and propositional calculus
 
-**De Morgan's Law:** show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
+* De Morgan's Law: show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
 
-**Comparing Numbers**
+* Comparing Numbers
 
-**Comparing Strings**
+* Comparing Strings
 
-**Comparing Objects**
+* Comparing Objects
 
-**for loop, enhanced for loop:** For loops are loops that iterate a variable through a list and allow the variable to be manipulated in the loop. 3 different parts for a loop header - (initialization, Boolean expression, increment/decrement) Before the first Boolean expression is evaluated, the initialization statement is  executed. Loop control variable. Both for loops and while loops can be used interchangeably when coding. If we are repeating statements for a unknown # of time, a while loop is better because it isolates the Boolean expression. 
+* for loop, enhanced for loop: For loops are loops that iterate a variable through a list and allow the variable to be manipulated in the loop. 3 different parts for a loop header - (initialization, Boolean expression, increment/decrement) Before the first Boolean expression is evaluated, the initialization statement is  executed. Loop control variable. Both for loops and while loops can be used interchangeably when coding. If we are repeating statements for a unknown # of time, a while loop is better because it isolates the Boolean expression. 
 
-**while loop versus do while loop:** These iteration statements change the control of the statements until a condition is met. A boolean expression is evaluated b4 each of the iterations including the 1st. If “true” the loop is created. If “false” the iteration ceases/dies. 
+* while loop versus do while loop: These iteration statements change the control of the statements until a condition is met. A boolean expression is evaluated b4 each of the iterations including the 1st. If “true” the loop is created. If “false” the iteration ceases/dies. 
 
-**nested loops:** An enhanced for loop has a variable in the header , In each iteration, the variable is assigned to a copy of an element without using the element’s index. Assigning a new value doesn’t change the value stored in the array.
+* nested loops: An enhanced for loop has a variable in the header , In each iteration, the variable is assigned to a copy of an element without using the element’s index. Assigning a new value doesn’t change the value stored in the array.
 
-**Big O notation (Hash map, Binary Search, Single loop, Nested Loop)**
+* Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 
-**Creating a Class, describe Naming Conventions**
+* Creating a Class, describe Naming Conventions
 
-**Constructor, describe why there is no return:** Constructor needs to initialize the above instance variables, so you must set gradeLevel, name, and age. When a constructor is called, the parameters are local variables, so the variables are only defined inside that constructor. The parameter names are different from the instance variables.
+* Constructor, describe why there is no return: Constructor needs to initialize the above instance variables, so you must set gradeLevel, name, and age. When a constructor is called, the parameters are local variables, so the variables are only defined inside that constructor. The parameter names are different from the instance variables.
 
-**Accessor methods, relationship to getter**
+* Accessor methods, relationship to getter
 
-**Mutator methods, relationship to setter, describe void return type**
+* Mutator methods, relationship to setter, describe void return type
 
-**Static variables, Class variables**
+* Static variables, Class variables
 
-**Static methods, Class methods**
+* Static methods, Class methods
 
-**this Keyword:** In a non-static method/constructor, “This” is a reference to the object - which is called by method/constructor. 
+* this Keyword: In a non-static method/constructor, “This” is a reference to the object - which is called by method/constructor. 
 “This” can be used to pass the object as a parameter in a method. 
 
-**main method, tester methods**
+* main method, tester methods
 
-**Inheritance, extends**
+* Inheritance, extends
 
-**Subclass constructor, super Keyword**
+* Subclass constructor, super Keyword
 
-**Overloading a method, same name different parameters**
+* Overloading a method, same name different parameters
 
-**Overriding a method, same signature of a method**
+* Overriding a method, same signature of a method
 
-**Abstract Class, Abstract Method**
+* Abstract Class, Abstract Method
 
-**Object superclass methods: toString(), compare(), clone()**
+* Object superclass methods: toString(), compare(), clone()
 
-**Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();**
+* Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 
-**Polymorphism: any of overloading, overriding, late binding:** Utilize the Object class through inheritance. At compile time, methods in or inherited by the declared type determine the correctness of a non-static method call. When you run-time - the actual type is executed for a non-static method call. 
+* Polymorphism: any of overloading, overriding, late binding: Utilize the Object class through inheritance. At compile time, methods in or inherited by the declared type determine the correctness of a non-static method call. When you run-time - the actual type is executed for a non-static method call. 
