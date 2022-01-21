@@ -105,7 +105,7 @@ public int compareTo(Number n1, Number n2) {
     return b1.compareTo(b2);
 }
 ```
-* Comparing Strings
+* Comparing Strings: It is used in authentication (by equals() method), sorting (by compareTo() method), reference matching (by == operator) etc.
 ```
 String a = Computer;
 String b = Phone; 
@@ -115,7 +115,7 @@ if(a == b){
 ```
 
 
-* Comparing Objects
+* Comparing Objects: By comparing two objects, the value of those objects is not 1. Rather it is their memory addresses in the stack that are different since both objects were created using the new operator. 
 ```
 Integer a = new Integer(1);
 Integer b = new Integer(1);
@@ -234,7 +234,7 @@ public class Main {
   }
 }
 ```
-* main method, tester methods
+* main method, tester methods: Other methods, like println, carry out a sequence of actions without returning a result. Java uses the keyword void to define such methods:
 ```
 public class Test {
 
@@ -245,7 +245,8 @@ static void main(String[] args){
 }
 }
 ```
-* Inheritance, extends
+* Inheritance, extends: Inheritance can be used to create class hierarchy where the parent classes are called “superclasses” and the child classes are called “subclasses” The child class inherits any attributes or behaviors written into the parent class like in biology, a baby would inherit its parents features.
+
 ```
 class Bicycle {
     // the Bicycle class has two fields
@@ -308,7 +309,7 @@ class MountainBike extends Bicycle {
     }
 }
 ```
-* Subclass constructor, super Keyword
+* Subclass constructor, super Keyword: Super can be used to call a superclass's constructors and methods. Superclass method can be called in a subclass by using Super with the method name and passing appropriate parameters. 
 
 public class Subclass extends Superclass {
 
@@ -347,7 +348,7 @@ class Child extends Parent {
     }
 }
 ```
-* Abstract Class, Abstract Method
+* Abstract Class, Abstract Method: An abstract class is a class that is declared abstract —it may or may not include abstract methods. Abstract classes cannot be instantiated, but they can be subclassed.
 ```
 abstract class Animal {
   // Abstract method (does not have a body)
@@ -358,7 +359,7 @@ abstract class Animal {
   }
 }
 ```
-* Object superclass methods: toString(), compare(), clone()
+* Object superclass methods: toString(), compare(), clone(): Subclasses of Object often override the equals and toString methods with class-specific implementations. Accessor methods allow other clients to access an object’s data. Accessor methods must be public so they can be accessed. They can either be Getter methods or toString()
 ```
 public String toString()
     {
