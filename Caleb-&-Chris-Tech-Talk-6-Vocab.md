@@ -152,17 +152,23 @@ for (String i : cars) {
 
 * main method, tester methods
 
-* Inheritance, extends
+* Inheritance, extends: Inheritance can be used to create class hierarchy where the parent classes are called “superclasses” and the child classes are called “subclasses”
+Benefits to inheritance:
+- You don’t need rewrite the methods for every subclass
+- Makes high-level classes more reusable
+- Organizes the code
+- Easier to maintain the program
 
-* Subclass constructor, super Keyword
+* Subclass constructor, super Keyword: Keyword: Super can be used to call a superclass's constructors and methods. Superclass method can be called in a subclass by using Super with the method name and passing appropriate parameters. 
+
 
 * Overloading a method, same name different parameters
 
-* Overriding a method, same signature of a method
+* Overriding a method, same signature of a method: Subclasses of Object often override the equals and toString methods with class-specific implementations. Inherit methods - public methods in the superclass become public methods of the subclass. Override methods  - new and different implementation of an already existing method in the superclass
 
 * Abstract Class, Abstract Method
 
-* Object superclass methods: toString(), compare(), clone()
+* Object superclass methods: toString(), compare(), clone():  Subclasses of Object often override the equals and toString methods with class-specific implementations.
 
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 
