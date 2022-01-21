@@ -87,7 +87,12 @@ public class TestNum
 ```
 * Truth Tables:  mathematical table used in logic—specifically in connection with Boolean algebra, boolean functions, and propositional calculus
 ```
-__![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fntci.on.ca%2Fcompsci%2Fjava%2Fch3%2F3_4.html&psig=AOvVaw3gkK1-ImhBCZviEQXA7cGe&ust=1642837101443000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPCbt6WrwvUCFQAAAAAdAAAAABAD)__
+| A | B| A && B| A || B | !A
+| --- |:---:| ---:| -----:| -----:|
+|True| False| False| True | False |
+|False| True |False |True  | True  |
+|True |False |False |True  |False  |
+|False | False | False | False | True |
 ```
 * De Morgan's Law: show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
 
