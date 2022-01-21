@@ -66,6 +66,11 @@ class Gfg2 {
 }
 
 ```
+
+```
+import java.util.Random;
+```
+
 * Compound Boolean Expression: == MEAN equal to , != MEAN not equal to , Relational operators evaluate to  || True or False , A two-way selection is written when there are two sets of statements - one to be executed when the boolean condition = true, and another set for when the boolean condition = false. 
 ```
 public class TestNum
