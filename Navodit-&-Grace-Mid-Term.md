@@ -14,11 +14,15 @@
 
 * Compound Boolean Expression
     * These are logic operators: || , && , true or false outputs 
-    * Add Images
-
+```
+Boolean a = True;
+Boolean b = True;
+if(a && b){
+   System.out.println("Both values are the same")
+} 
+```
 * Truth Tables
     * Table which outlines the combination of two boolean values. (T&F, T or F)
-    * Add Image
 
 | A | B| A and B| A or B | Not A
 | --- |:---:| ---:| -----:| -----:|
@@ -223,6 +227,52 @@ public class Shotgun extends Weapon { //Inheritance
 * Abstract Class, Abstract Method
      * An abstract class is a restricted class that does not have the ability to create objects and instead rely on inheritance.
      * Abstract Methods can only be used within abstract classes, and they lack bodies, which are provided by the subclass.
+```
+public class Main {
+    public static void main(String [] args){
+
+        Player player = new Player(); // Player Object
+
+        player.Run(); // We only want to call this method
+        player.Jump();
+     }
+```
+```
+public class Player{
+
+    int health;
+    int level;
+
+    public void Run(){
+       System.out.println("                        ,////,");
+       System.out.println("                        /// 6|");
+       System.out.println("                        //  _|");
+       System.out.println("                       _/_,-'");
+       System.out.println("                  _.-/'/   \\   ,/;,");
+       System.out.println("               ,-' /'  \\_   \\ / _/");
+       System.out.println("               `\\ /     _/\\  ` /");
+       System.out.println("                 |     /,  `\\_/");
+       System.out.println("                 |     \\'");
+       System.out.println(" pb  /\\_        /`      /\\");
+       System.out.println("   /' /_``--.__/\\  `,. /  \\");
+       System.out.println("  |_/`  `-._     `\\/  `\\   `.");
+       System.out.println("            `-.__/'     `\\   |");
+       System.out.println("                          `\\  \\");
+       System.out.println("                            `\\ \\");
+       System.out.println("                              \\_\\__");
+       System.out.println("                               \\___)");
+    }
+
+    public void Jump(){
+       System.out.println(" \\O___");
+       System.out.println(" __\\   \\");
+       System.out.println("/  /");
+       System.out.println("  /");
+
+    }
+
+}
+```
 
 * Object superclass methods: toString(), compare(), clone()
      * These things are the most important and are at the top of the priority list. These super class methods are at the absolute top of the hierarchy and have complete control.
