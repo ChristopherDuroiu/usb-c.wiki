@@ -97,7 +97,14 @@ public class TestNum
 * De Morgan's Law: show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
 
 * Comparing Numbers
-
+```
+public int compareTo(Number n1, Number n2) {
+    // ignoring null handling
+    BigDecimal b1 = new BigDecimal(n1.doubleValue());
+    BigDecimal b2 = new BigDecimal(n2.doubleValue());
+    return b1.compareTo(b2);
+}
+```
 * Comparing Strings
 ```
 String a = Computer;
@@ -109,9 +116,19 @@ if(a == b){
 
 
 * Comparing Objects
+```
+Integer a = new Integer(1);
+Integer b = new Integer(1);
 
+assertThat(a.equals(b)).isTrue();
+```
 * for loop, enhanced for loop: For loops are loops that iterate a variable through a list and allow the variable to be manipulated in the loop. 3 different parts for a loop header - (initialization, Boolean expression, increment/decrement) Before the first Boolean expression is evaluated, the initialization statement is  executed. Loop control variable. Both for loops and while loops can be used interchangeably when coding. If we are repeating statements for a unknown # of time, a while loop is better because it isolates the Boolean expression. 
-
+```
+String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+for (String i : cars) {
+  System.out.println(i);
+}
+```
 * while loop versus do while loop: These iteration statements change the control of the statements until a condition is met. A boolean expression is evaluated b4 each of the iterations including the 1st. If “true” the loop is created. If “false” the iteration ceases/dies. 
 
 * nested loops: An enhanced for loop has a variable in the header , In each iteration, the variable is assigned to a copy of an element without using the element’s index. Assigning a new value doesn’t change the value stored in the array.
