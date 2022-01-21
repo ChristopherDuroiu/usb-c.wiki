@@ -17,6 +17,14 @@
 * Comparing Numbers
 
 * Comparing Strings
+```
+String a = Computer;
+String b = Phone; 
+if(a == b){
+	System.out.println(“They are both working together”)
+}
+```
+
 
 * Comparing Objects
 
