@@ -396,3 +396,6 @@ class Dog extends Animal {
 ```
 PBL Tech Terms:
 API used to pull crypto prices: https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/java/com/example/sping_portfolio/controllers/chris/CyrptoApi.java
+
+CRUD database:
+https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/java/com/example/sping_portfolio/controllers/chris/Comment.java
