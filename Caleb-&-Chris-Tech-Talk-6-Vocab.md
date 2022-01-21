@@ -86,14 +86,14 @@ public class TestNum
 }
 ```
 * Truth Tables:  mathematical table used in logic—specifically in connection with Boolean algebra, boolean functions, and propositional calculus
-```
-| A | B| A and B| A or B | Not A
+
+| A | B| A && B| A ll B | !A
 | --- |:---:| ---:| -----:| -----:|
-|False| False| False| False | False |
+|True| False| False| True | False |
 |False| True |False |True  | True  |
-|True |False |False |True  |False  |
+|False |False |False |False | True  |
 |True | True | True | True | False |
-```
+
 * De Morgan's Law: show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
 
 * Comparing Numbers
