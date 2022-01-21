@@ -165,9 +165,53 @@ public static void main(String[] args){
 * main method, tester methods
      * Method that is used to run and test certain functionalities of a class. After it is tested, the method can be deleted or be set to private. 
 
+```
+
+public static void newLine() {
+    System.out.println();
+}
+
+public static void main(String[] args) {
+    System.out.println("First line.");
+    newLine();
+    System.out.println("Second line.");
+}
+```
+
 * Inheritance, extends
      * When the parent class’s properties extends over in another class, known as the child class
      * To extend these properties, the sub class needs to be initialized like so:
+
+```
+public class Weapon {
+    private int damage;
+
+    public void equip(){
+        System.out.print("Gun Equipped");
+    }
+
+    public void getDamage(){
+        System.out.println(damage);
+    }
+
+    public void setDamage(int x){
+        damage = x;
+    }
+
+}
+```
+```
+public class Shotgun extends Weapon { //Inheritance
+
+    @Override
+    public void equip() {
+        System.out.println("Shotgun Equipped");
+    }
+
+
+
+}
+```
 
 * Subclass constructor, super Keyword
      * A class that is derived from another class. A class from which the subclass is derived is called a superclass
