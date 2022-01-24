@@ -106,11 +106,16 @@ public class TestNum
 
 * Comparing Numbers
 ```
-public int compareTo(Number n1, Number n2) {
-    // ignoring null handling
-    BigDecimal b1 = new BigDecimal(n1.doubleValue());
-    BigDecimal b2 = new BigDecimal(n2.doubleValue());
-    return b1.compareTo(b2);
+public class SimpleTesting{ 
+    public static void main(String[] args) {
+
+        Integer a = new Integer(18);
+        Integer b = new Integer(18);
+        if(a.equals(b)) {
+            System.out.println("Both are equal");
+        }else System.out.println("Not equal");
+        
+    }
 }
 ```
 * Comparing Strings: It is used in authentication (by equals() method), sorting (by compareTo() method), reference matching (by == operator) etc.
