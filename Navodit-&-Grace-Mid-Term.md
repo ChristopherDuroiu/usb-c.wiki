@@ -140,6 +140,16 @@ for (int row = 0; row < board.length; row++) {
 
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
     * describes the set of all algorithms that run no worse than a certain speed
+    * Binary Search:
+```
+mid = (low + high)/2
+if (x == arr[mid])
+   return mid
+else if (x > arr[mid]) // x is on the right side
+   low = mid + 1
+else                  // x is on the left side
+   high = mid - 1
+```
 
 * Creating a Class, describe Naming Conventions
     * Identifiers can’t use reserved words. Identifiers can’t be words such as null, true and false as they are literals.
