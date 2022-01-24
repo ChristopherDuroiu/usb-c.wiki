@@ -356,3 +356,5 @@ public class Player{
 
 * Web API, REST, FETCH, Async, Request, Response, CRUD
    <img src = "https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/resources/static/images/navodit/crud.png" width=750>
+
+   * [POJO](https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/java/com/example/sping_portfolio/controllers/student/User.java)
