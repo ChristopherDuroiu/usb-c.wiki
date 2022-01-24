@@ -173,6 +173,12 @@ for (int i = 1; i <= 5; ++i) {
 }
 ```
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+```
+Hash map: Hashmap best and average case for Search, Insert and Delete is O(1) and worst case is O(n). Hash tables are the implementation of associative arrays
+Binary Search: Search a sorted array by repeatedly dividing the search interval in half repeatedly 
+Single loop: The big O of a loop is the number of iterations of the loop into number of statements within the loop.
+
+```
 
 * Creating a Class, describe Naming Conventions
 ```
