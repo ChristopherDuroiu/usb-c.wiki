@@ -68,7 +68,13 @@ if(a && b){
 
 * Demorgan's law
     * Set of laws that determine the combination of 2 boolean variables with && / || / ! 
-    * Add Image
+```
+int x = 2;
+     int y = 3;
+     System.out.println(!(x < 3 && y > 2));
+
+output: false
+```
 
 * Comparing Numbers
     * Can compare two integers with ==/>/</!=.equals()
