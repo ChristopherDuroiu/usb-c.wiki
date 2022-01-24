@@ -3,6 +3,21 @@
 * Casting, specifically for Division
    * If two integers divide each other, result will be rounded to integer. If double is involved in division, result will be double.
 
+```
+System.out.println(1/3);
+System.out.println(1 / 3);
+System.out.println(1.0 / 3);
+System.out.println(1 / 3.0);
+System.out.println((double) 1 / 3);
+```
+```
+Output:
+0
+0.3333333333333333
+0.3333333333333333
+0.3333333333333333
+```
+
 * Casting, specifically for Truncating or Rounding
    * When a double is converted to an integer, the decimal places are removed.
 
