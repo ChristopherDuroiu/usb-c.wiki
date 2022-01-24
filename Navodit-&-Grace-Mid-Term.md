@@ -21,6 +21,19 @@ Output:
 * Casting, specifically for Truncating or Rounding
    * When a double is converted to an integer, the decimal places are removed.
 
+```
+double number = 5.0 / 3;
+int nearestInt = (int)(number + 0.5);
+System.out.println(5.0/3);
+System.out.println((int)number));
+System.out.println(5.0/3 + nearestInt);
+```
+```
+output:
+1.6666666666666667
+1
+2
+```
 * Wrapper Classes, why wrap int, double
    * You can utilize methods on data types by creating a class for them (eg. Integer, Double). Concatenation, rules on mixed type Concatenation
 
