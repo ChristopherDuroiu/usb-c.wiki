@@ -37,8 +37,15 @@ output:
 * Wrapper Classes, why wrap int, double
    * You can utilize methods on data types by creating a class for them (eg. Integer, Double). Concatenation, rules on mixed type Concatenation
 
+```
+ArrayList<Integer> myNumbers = new ArrayList<Integer>();
+```
+
 * Math class, specifically Random usage
     * The java.lang.Math.random() method returns a pseudorandom double type number greater than or equal to 0.0 and less than 1.0.
+```
+double rand = Math.random();
+```
 
 * Compound Boolean Expression
     * These are logic operators: || , && , true or false outputs 
