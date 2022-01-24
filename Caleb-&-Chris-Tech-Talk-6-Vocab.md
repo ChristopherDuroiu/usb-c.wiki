@@ -100,6 +100,9 @@ public class TestNum
 |True | True | True | True | False |
 
 * De Morgan's Law: show how to handle the negation of a complex conditional, which is a conditional statement with more than one condition joined by an and" && " , or or " || ".
+```
+ !(a && b) == !a || !b
+```
 
 * Comparing Numbers
 ```
