@@ -226,12 +226,12 @@ public class CheckingAccount{
   }
 }
 ```
-* Static variables, Class variables
+* Static variables, Class variables: static variables are used to keep track of information that relates logically to an entire class. Used for memory management. 
 ```
 public static int i;
     public static int j = 20;
 ```
-* Static methods, Class methods
+* Static methods, Class methods: methods in Java that can be called without creating an object of the class. It is used for the convenience side of things where we can just call by using the class name, where the method is just static.
 ```
 public static void geek(String vocab)
     {
