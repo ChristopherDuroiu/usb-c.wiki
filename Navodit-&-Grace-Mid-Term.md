@@ -129,7 +129,7 @@ int i=10;
          }while(i>1);
 ```
 * Nested loops
-    * A loop inside of another loop. Useful for two dimensional arrays
+    * A loop inside of another loop. Useful for two dimensional array
 ```
 for (int row = 0; row < board.length; row++) {
     for (int col = 0; col < board[row].length; col++) {
@@ -137,6 +137,7 @@ for (int row = 0; row < board.length; row++) {
     }
  }
 ```
+
 * Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
     * describes the set of all algorithms that run no worse than a certain speed
 
