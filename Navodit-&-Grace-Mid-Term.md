@@ -293,6 +293,18 @@ public class Player{
 * Object superclass methods: toString(), compare(), clone()
      * These things are the most important and are at the top of the priority list. These super class methods are at the absolute top of the hierarchy and have complete control.
 
+```
+  public String toString(){
+    String topping = "";
+    for (ToppingOptions t : toppings){
+      topping += t + ", ";
+    }
+    return cheese + " cheese " + size + " pizza with " +  topping + "for $" + getPizzaPrice();
+  }
+
+}
+```
+
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
      * It is late bound when an object is assigned to a variable that is defined to be of type Object. Although this type of object can retain references to any other object, it lacks many of the advantages of early-bound objects.
 
