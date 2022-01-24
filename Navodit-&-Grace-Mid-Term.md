@@ -300,3 +300,5 @@ public class Player{
      * Allows us to be able to perform methods in many different ways
 
 
+* Web API, REST, FETCH, Async, Request, Response, CRUD
+   <img src = "https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/resources/static/images/navodit/crud.png" width=750>
