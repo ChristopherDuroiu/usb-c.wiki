@@ -1,9 +1,9 @@
-* Casting, specifically for Division
+* Casting, specifically for Division: when we use division, casting will result in a double and through Java, a accurate answer is returned. 
 ```
 double a = 1.0/2; // java assumes 2 doubles and b = 0.5
 double b = 1/4.0; // java assumed 2 doubles and b = 0.25
 ```
-* Casting, specifically for Truncating or Rounding
+* Casting, specifically for Truncating or Rounding: Rounding a fraction/decimal value to the next highest # or the lower #. If it is less than .9999, it will go to 0. In Java, it always truncates down. 
 ```
 int c = 1/2; // java truncates integer division to 0
 int d = 5/4 ; // java truncates integer division to 1
@@ -21,7 +21,7 @@ public class Main {
     System.out.println(myChar);
   }
 ```
-* Concatenation, rules on mixed type Concatenation
+* Concatenation, rules on mixed type Concatenation: Another term for combining strings. We do not just add 2 different ints to create a String but rather they are being combined together. 
 ```
 normal concatenation: 
 String s="Sachin"+" Tendulkar";  
@@ -104,7 +104,7 @@ public class TestNum
  !(a && b) == !a || !b
 ```
 
-* Comparing Numbers
+* Comparing Numbers: When we compare numbers in Java, the return will be either a 1(true) or a 0(false). 
 ```
 public class SimpleTesting{ 
     public static void main(String[] args) {
@@ -119,6 +119,8 @@ public class SimpleTesting{
 }
 ```
 * Comparing Strings: It is used in authentication (by equals() method), sorting (by compareTo() method), reference matching (by == operator) etc.
+Correct comparsion that should be used is along the lines of 
+System.out.println(a.equals(b));
 ```
 String a = Computer;
 String b = Phone; 
@@ -142,7 +144,7 @@ for (String i : cars) {
   System.out.println(i);
 }
 ```
-* while loop versus do while loop: These iteration statements change the control of the statements until a condition is met. A boolean expression is evaluated b4 each of the iterations including the 1st. If “true” the loop is created. If “false” the iteration ceases/dies. 
+* while loop versus do while loop: These iteration statements change the control of the statements until a condition is met. A boolean expression is evaluated b4 each of the iterations including the 1st. If “true” the loop is created. If “false” the iteration ceases/dies. A do while loop will because run the code b4 checking the condition. 
 ```
 class whileLoopDemo {
     public static void main(String args[])
@@ -160,7 +162,7 @@ class whileLoopDemo {
     }
 }
 ```
-* nested loops: An enhanced for loop has a variable in the header , In each iteration, the variable is assigned to a copy of an element without using the element’s index. Assigning a new value doesn’t change the value stored in the array.
+* nested loops: An enhanced for loop has a variable in the header , In each iteration, the variable is assigned to a copy of an element without using the element’s index. Assigning a new value doesn’t change the value stored in the array. Used with multidimensional arrays and also matrixes. 
 ```
 for (int i = 1; i <= 5; ++i) {
   // codes
@@ -172,7 +174,7 @@ for (int i = 1; i <= 5; ++i) {
 ..
 }
 ```
-* Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+* Big O notation (Hash map, Binary Search, Single loop, Nested Loop): Big O notation is used to compare algorithms and see how fast they each run. The function in Java is tested and compared to others. 
 ```
 Hash map: Hashmap best and average case for Search, Insert and Delete is O(1) and worst case is O(n). Hash tables are the implementation of associative arrays
 Binary Search: Search a sorted array by repeatedly dividing the search interval in half repeatedly 
@@ -205,7 +207,7 @@ public class Main {
   }
 }
 ```
-* Accessor methods, relationship to getter
+* Accessor methods, relationship to getter: They get variables from other places in the code. We can use keyword Private and use the Accessor methods to access them. 
 ```
 public typeOfVar getVarName()
    {
@@ -213,7 +215,7 @@ public typeOfVar getVarName()
    }
 ```
 
-* Mutator methods, relationship to setter, describe void return type
+* Mutator methods, relationship to setter, describe void return type: These are setters, and they are used to set variables from elsewhere in the code. Just like getters, they can be accessed when private or public. 
 ```
 public class CheckingAccount{
   private int balance;
@@ -344,12 +346,12 @@ public class Subclass extends Superclass {
     }
 }
 ```
-* Overloading a method, same name different parameters
+* Overloading a method, same name different parameters: This essentially means when we override a method but use different parameter names/sequence).
 ```
 add(int, int)
 add(int, int, int)
 ```
-* Overriding a method, same signature of a method
+* Overriding a method, same signature of a method: Methods essentially do the same thing but the method in the subclass will override the method in the super-class. 
 
 class Parent {
     void show()
