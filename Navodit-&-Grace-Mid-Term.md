@@ -389,6 +389,8 @@ public class Player{
 
 }
 ```
+* Polymorphism: any of overloading, overriding, late binding
+     * Allows us to be able to perform methods in many different ways
 
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
      * It is late bound when an object is assigned to a variable that is defined to be of type Object. Although this type of object can retain references to any other object, it lacks many of the advantages of early-bound objects.
@@ -428,9 +430,6 @@ The animal makes a sound
 The pig says: wee wee
 The dog says: bow wow
 ```
-
-* Polymorphism: any of overloading, overriding, late binding
-     * Allows us to be able to perform methods in many different ways
 
 
 * Web API, REST, FETCH, Async, Request, Response, CRUD
