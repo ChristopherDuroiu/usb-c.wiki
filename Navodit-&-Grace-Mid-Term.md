@@ -157,6 +157,10 @@ else                  // x is on the left side
 
 * Creating a Class, describe Naming Conventions
     * Identifiers can’t use reserved words. Identifiers can’t be words such as null, true and false as they are literals.
+    * Classes should have a noun as their name and first letter of each interval should be capitalized.
+    * Variable Names should be short and meaningful. First letter is not capitalized but every word after that is. Should avoif using "$" or "_", even though they are allowed.
+    * Constants should be should be all uppercase with words separated by underscores ("_").
+    * Methods should be verbs, in mixed case with the first letter lowercase, with the first letter of each internal word capitalized.  
 
 * Class name starts with Capital letter.
     * Methods should start with lower case letters and have capital letters every new word
