@@ -384,6 +384,42 @@ public class Player{
 
 * Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
      * It is late bound when an object is assigned to a variable that is defined to be of type Object. Although this type of object can retain references to any other object, it lacks many of the advantages of early-bound objects.
+```
+class Animal {
+  public void animalSound() {
+    System.out.println("The animal makes a sound");
+  }
+}
+
+class Pig extends Animal {
+  public void animalSound() {
+    System.out.println("The pig says: wee wee");
+  }
+}
+
+class Dog extends Animal {
+  public void animalSound() {
+    System.out.println("The dog says: bow wow");
+  }
+}
+
+class Main {
+  public static void main(String[] args) {
+    Animal myAnimal = new Animal();  // Create a Animal object
+    Animal myPig = new Pig();  // Create a Pig object
+    Animal myDog = new Dog();  // Create a Dog object
+    myAnimal.animalSound();
+    myPig.animalSound();
+    myDog.animalSound();
+  }
+}
+```
+```
+Output: 
+The animal makes a sound
+The pig says: wee wee
+The dog says: bow wow
+```
 
 * Polymorphism: any of overloading, overriding, late binding
      * Allows us to be able to perform methods in many different ways
