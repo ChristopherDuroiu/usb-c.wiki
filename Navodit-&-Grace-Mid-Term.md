@@ -287,6 +287,31 @@ public class Shotgun extends Weapon { //Inheritance
 
 * Subclass constructor, super Keyword
      * A class that is derived from another class. A class from which the subclass is derived is called a superclass
+     * If a method in a subclass overrides a method in the superclass, then then method in the superclass can be called by super keyword
+```
+public class Superclass {
+
+    public void printMethod() {
+        System.out.println("Printed in Superclass.");
+    }
+}
+```
+```
+public class Subclass extends Superclass {
+
+    // overrides printMethod in Superclass
+    public void printMethod() {
+        super.printMethod();
+        System.out.println("Printed in Subclass");
+    }
+    public static void main(String[] args) {
+        Subclass s = new Subclass();
+        s.printMethod();    
+    }
+}
+```
+
+ 
 
 * Overloading a method, same name different parameters Overriding a method, same signature of a method
      * Overriding is a feature that allows a subclass or child class to implement a method that one of its superclasses or parent classes has already implemented.
