@@ -99,7 +99,11 @@ if(a == b){
 
 * Comparing Objects
    * Take an instance variable of an object and then convert it into hash to compare. 
-
+```
+false != true → true
+true == true → true
+2 == “2” → false
+```
 
 
 * for loop, enhanced for loop
