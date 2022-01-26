@@ -100,16 +100,18 @@ if(a == b){
 * Comparing Objects
    * Take an instance variable of an object and then convert it into hash to compare. 
 ```
-false != true → true
-true == true → true
-2 == “2” → false
+Student a = new Student("Navodit", 10);
+Student b = new Student("John", 11);
+assertThat(a.equals(b)).isTrue();
+
 ```
 
 
 * for loop, enhanced for loop
    * A loop that repeats for a certain amount of time. Enhanced for loop is used to iterate through elements in an array. 
 
-```int[] numbers = {3, 9, 5, -5};
+```
+    int[] numbers = {3, 9, 5, -5};
    
     for (int number: numbers) {
       System.out.println(number);
