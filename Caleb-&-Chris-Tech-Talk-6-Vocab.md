@@ -1,15 +1,17 @@
-* Casting, specifically for Division: when we use division, casting will result in a double and through Java, a accurate answer is returned. 
+* Casting, specifically for Division: when we use division, the variable of the cast is specified in a type. Integers are truncating because they have to be whole numbers ; often they are decimals when we divide rather whole numbers.
+
+
 ```
 double a = 1.0/2; // java assumes 2 doubles and b = 0.5
 double b = 1/4.0; // java assumed 2 doubles and b = 0.25
 ```
-* Casting, specifically for Truncating or Rounding: Rounding a fraction/decimal value to the next highest # or the lower #. If it is less than .9999, it will go to 0. In Java, it always truncates down. 
+* Casting, specifically for Truncating or Rounding: Rounding a fraction/decimal value to the near integer. If it is less than .9999, it will go to 0. In Java, it always rounds down. 
 ```
 int c = 1/2; // java truncates integer division to 0
 int d = 5/4 ; // java truncates integer division to 1
 ```
 
-* Wrapper Classes, why wrap int, double: Integer class must be capitalized and is a wrapper class (not to be confused with the data type, int) , Can create and display objects by wrapping around statements like System.out.println
+* Wrapper Classes, why wrap int, double: Integer class must be capitalized and is a wrapper class (not to be confused with the data type, int) , Can create and display objects by wrapping around statements like System.out.println. Primitive data types like int are being converted to objects.
 ```
 public class Main {
   public static void main(String[] args) {
@@ -34,7 +36,11 @@ String s=50+30+"Sachin"+40+40;
 After a string literal, all the + will be treated as string concatenation operator.
 ```
 
-* Math class, specifically Random usage: Math class methods - already defined, returns numbers, static (part of java.lang.Math package)
+```
+System.out.println("Goodbye" + person + " see you later");
+```
+
+* Math class, specifically Random usage: Math class methods - already defined, returns numbers, static (part of java.lang.Math package). For random usage, we use can use the function: Math.random();
 ```
 examples of class usage:
 Math.min(5, 10);
@@ -71,7 +77,7 @@ class Gfg2 {
 import java.util.Random;
 ```
 
-* Compound Boolean Expression: == MEAN equal to , != MEAN not equal to , Relational operators evaluate to  || True or False , A two-way selection is written when there are two sets of statements - one to be executed when the boolean condition = true, and another set for when the boolean condition = false. 
+* Compound Boolean Expression: == MEAN equal to , != MEAN not equal to , Relational operators evaluate to  || True or False , A two-way selection is written when there are two sets of statements - one to be executed when the boolean condition = true, and another set for when the boolean condition = false. Basically to check if a given statement is true or not.
 ```
 public class TestNum
 {
