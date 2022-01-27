@@ -38,7 +38,8 @@ output:
    * You can utilize methods on data types by creating a class for them (eg. Integer, Double). Concatenation, rules on mixed type Concatenation
 
 ```
-ArrayList<Integer> myNumbers = new ArrayList<Integer>();
+Integer i = 20;
+    System.out.println(Integer.toBinaryString(i));
 ```
 
 * Math class, specifically Random usage
@@ -403,3 +404,4 @@ The dog says: bow wow
    <img src = "https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/resources/static/images/navodit/crud.png" width=750>
 
    * [POJO](https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/java/com/example/sping_portfolio/controllers/student/User.java)
+   * [Web API](https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/java/com/example/sping_portfolio/controllers/chris/CyrptoApi.java)
