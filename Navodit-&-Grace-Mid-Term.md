@@ -61,7 +61,7 @@ if(a && b){
 
 | A | B| A and B| A or B | Not A
 | --- |:---:| ---:| -----:| -----:|
-|False| False| False| False | False |
+|False| False| False| False | True |
 |False| True |False |True  | True  |
 |True |False |False |True  |False  |
 |True | True | True | True | False |
@@ -79,13 +79,13 @@ output: false
 * Comparing Numbers
     * Can compare two integers with ==/>/</!=.equals()
 
-`
+```
 int a = 10;     
 int b =20;
-if(a = b){
-system.out.println("a is the same as b");
+if(a == b){
+   system.out.println("a is the same as b");
 }
-`
+```
 * Comparing Strings
    * Can compare two strings with == or !=
 
