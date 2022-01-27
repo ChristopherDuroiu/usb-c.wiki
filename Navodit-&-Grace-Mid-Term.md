@@ -206,7 +206,7 @@ public class Dog
 
     public void setAge(String newName)
     {
-       this.name = NewName
+       this.name = newName
  ```
 
 * Static variables, Class variables
