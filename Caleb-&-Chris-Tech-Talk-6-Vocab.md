@@ -128,11 +128,11 @@ public class SimpleTesting{
 Correct comparsion that should be used is along the lines of 
 System.out.println(a.equals(b));
 ```
-String a = Computer;
-String b = Phone; 
+String a = "Computer";
+String b = "Phone"; 
 if(a == b){
 	System.out.println(“They are both working together”)
-}
+} else{System.out.println(“They are not working together”)}
 ```
 
 
