@@ -131,8 +131,10 @@ System.out.println(a.equals(b));
 String a = "Computer";
 String b = "Phone"; 
 if(a == b){
-	System.out.println(“They are both working together”)
-} else{System.out.println(“They are not working together”)}
+	System.out.println(“They are both working together”);
+} else{
+System.out.println(“They are not working together”);
+}
 ```
 
 
