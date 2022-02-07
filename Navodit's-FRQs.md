@@ -2,6 +2,8 @@
 
 ## FRQ Demo
 * [Video](https://www.youtube.com/watch?v=CEsfZ0_mpr8)
+## FRQ Menu
+* [Menu](http://dnstonks.cf/navodit)
 
 ## Frq 1
 ### Link to FRQ
