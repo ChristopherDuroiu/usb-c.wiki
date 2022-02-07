@@ -1,1 +1,1 @@
-# Navodit's FRQs 
+# Navodit's FRQ Learnings
