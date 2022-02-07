@@ -5,7 +5,8 @@
 
 ## Frq 1
 ### Link to FRQ
-* [FRQ1](http://dnstonks.cf/navodit/frq1)
+* [FRQ1 Page](http://dnstonks.cf/navodit/frq1)
+* [FRQ 1 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/LightSequence)
 ### Running the FRQ
 * Input a sequence of numbers of any size.
 * User can input another sequence that can be placed in another sequence at a certain index, also from user input. 
@@ -19,7 +20,8 @@
 
 ## Frq 2
 ### Link to FRQ
-* [FRQ2](http://dnstonks.cf/navodit/frq2)
+* [FRQ2 Page](http://dnstonks.cf/navodit/frq2)
+* [FRQ2 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/Rsvp)
 ### Running the FRQ
 * User can select if they are attending the dinner party.
 * If not, then the code will return "Sorry you can't make it"
@@ -32,7 +34,8 @@
 
 ## Frq 3
 ### Link to FRQ
-* [FRQ3](http://dnstonks.cf/draw)
+* [FRQ3 Page](http://dnstonks.cf/draw)
+* [FRQ 3 Code](https://github.com/ChristopherDuroiu/usb-c/blob/main/src/main/resources/templates/hackathon1.html)
 ### Running the FRQ
 * User can input the coordinates for the bottom left corner of the square.
 * User can also select the side length of the square.
@@ -44,7 +47,8 @@
 
 ## Frq 4
 ### Link to FRQ
-* [FRQ4](http://dnstonks.cf/navodit/frq4)
+* [FRQ4 Page](http://dnstonks.cf/navodit/frq4)
+* [FRQ4 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/Substring)
 ### Running the FRQ
 * User can input a string and the program will return the longest substring with repeating characters.
 * For ex. 
@@ -58,7 +62,8 @@
 
 ## FRQ 5
 ### Link to FRQ
-* [FRQ5](http://dnstonks.cf/navodit/frq5)
+* [FRQ5 Page](http://dnstonks.cf/navodit/frq5)
+* [FRQ5 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/Pizza)
 ### Running the FRQ
 * Run the Repl. 
 * Repl will print an output using the ToString method.
@@ -70,7 +75,8 @@
 
 ## FRQ 6
 ### Link to FRQ
-* [FRQ6](http://dnstonks.cf/navodit/frq6)
+* [FRQ6 Page](http://dnstonks.cf/navodit/frq6)
+* [FRQ6 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/Ending)
 ### Running the FRQ
 * User will input 6 words. Each word goes in each text box.
 * The code will filter out all of the words that end with -ing.
@@ -83,7 +89,8 @@
 
 ## FRQ 7
 ### Link to FRQ
-* [FRQ7](http://dnstonks.cf/navodit/frq7)
+* [FRQ7 Page](http://dnstonks.cf/navodit/frq7)
+* [FRQ 7 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/Username)
 ### Running the FRQ
 * User will input their first name and last name in their designated text boxes.
 * The program will return a list of username with parts of their name and a random number, ranging from 0-100.
@@ -94,7 +101,8 @@
 
 ## FRQ 8
 ### Link to FRQ
-* [FRQ8](http://dnstonks.cf/navodit/frq8)
+* [FRQ8 Page](http://dnstonks.cf/navodit/frq8)
+* [FRQ8 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/Book)
 ### Running the FRQ
 * User will enter information about a book.
   * Title
@@ -110,7 +118,8 @@
 
 ## FRQ 9
 ### Link to FRQ
-* [FRQ9](http://dnstonks.cf/navodit/frq9)
+* [FRQ9 Page](http://dnstonks.cf/navodit/frq9)
+* [FRQ9 Code](https://github.com/ChristopherDuroiu/usb-c/tree/main/src/main/java/com/example/sping_portfolio/controllers/navodit/GCF)
 ### Running the FRQ
 * User will enter two numbers in their respective text boxes. 
 * The code will organize the numbers and put the larger number as the first number. The other number will be the second number.
